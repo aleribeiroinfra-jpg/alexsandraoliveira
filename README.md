@@ -2,11 +2,6 @@
 <img src="capa-github.png.png" width="100%" />
 </div>
 
-
-<div align="center">
-  <img src="capa-github.png.png" width="100%" />
-</div>
-
 # Olá! Eu sou Alexsandra Oliveira 👩‍💻
 
 Profissional de TI com atuação em Suporte Técnico e Service Desk, interessada em infraestrutura, redes, administração de sistemas e segurança da informação.
