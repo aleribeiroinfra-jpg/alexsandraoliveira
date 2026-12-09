@@ -34,13 +34,13 @@ Utilizo este espaço para compartilhar projetos, laboratórios práticos, estudo
 - Redes de computadores
 - Administração e manutenção de computadores
 
-### Cloud e Segurança
+### Cloud e Segurança - Cursando
 - Microsoft Azure
 - Segurança da Informação
 - Fundamentos de Cibersegurança
 - Administração de ambientes e infraestrutura
 
-### Desenvolvimento e Automação
+### Desenvolvimento e Automação - Cursando
 - Python
 - HTML5
 - CSS3
@@ -51,24 +51,10 @@ Utilizo este espaço para compartilhar projetos, laboratórios práticos, estudo
 ---
 
 ## 🚀 Projetos
-
-### InovaSaúde
-Projeto de desenvolvimento de uma aplicação utilizando Python, SQLite e Tkinter.
-
-**Tecnologias:** Python | SQLite | Tkinter
-
-Objetivo: desenvolver conhecimentos em programação, banco de dados e construção de aplicações.
-
-### Laboratórios de Infraestrutura
-Estudos práticos envolvendo:
-- Linux e administração de servidores.
-- Redes e conectividade.
-- Windows e Microsoft 365.
-- Infraestrutura e segurança.
-
+- Em Construção 
 ---
 
-## 📚 Formação e estudos
+## 📚 Formação e estudos - Cursando
 
 - Análise e Desenvolvimento de Sistemas.
 - Administração de Sistemas Linux.
