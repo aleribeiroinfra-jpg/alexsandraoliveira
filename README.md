@@ -4,9 +4,9 @@
 
 # Olá! Eu sou Alexsandra Oliveira 👩‍💻
 
-Profissional de TI com atuação em Suporte Técnico e Service Desk, interessada em infraestrutura, redes, administração de sistemas e segurança da informação.
+Profissional de TI com atuação em Suporte Técnico e Service Desk, com interesse em infraestrutura, redes, administração de sistemas e Segurança da Informação.
 
-Utilizo este espaço para compartilhar projetos, laboratórios práticos, estudos e minha evolução profissional na área de tecnologia.
+Este espaço é dedicado ao compartilhamento de projetos, laboratórios práticos, estudos e experiências, registrando minha evolução profissional na área de tecnologia.
 
 ---
 
@@ -16,12 +16,13 @@ Utilizo este espaço para compartilhar projetos, laboratórios práticos, estudo
 - Experiência com atendimento técnico e resolução de incidentes.
 - Interesse em infraestrutura de TI e administração de redes.
 - Estudos em Linux e Microsoft 365.
-- Desenvolvimento de projetos com Python e bancos de dados.
-- Em evolução nas áreas de Cloud Computing e Cibersegurança.
+- Desenvolvimento de projetos utilizando Python e bancos de dados.
+- Em desenvolvimento profissional nas áreas de Cloud Computing e Cibersegurança.
 
 ## 🛠️ Tecnologias e conhecimentos
 
-### Infraestrutura e Suporte
+### 🖥️ Infraestrutura e Suporte
+
 - Service Desk / Help Desk
 - Windows
 - Linux
@@ -29,13 +30,15 @@ Utilizo este espaço para compartilhar projetos, laboratórios práticos, estudo
 - Redes de computadores
 - Administração e manutenção de computadores
 
-### Cloud e Segurança - Cursando
+### ☁️ Cloud e Segurança — Em formação
+
 - Microsoft Azure
 - Segurança da Informação
 - Fundamentos de Cibersegurança
 - Administração de ambientes e infraestrutura
 
-### Desenvolvimento e Automação - Cursando
+### 💻 Desenvolvimento e Automação — Em formação
+
 - Python
 - HTML5
 - CSS3
@@ -46,10 +49,14 @@ Utilizo este espaço para compartilhar projetos, laboratórios práticos, estudo
 ---
 
 ## 🚀 Projetos
-- Em Construção 
+
+Atualmente, estou desenvolvendo projetos práticos e laboratórios para aplicar os conhecimentos adquiridos durante minha formação.
+
+Em breve, novos projetos estarão disponíveis neste perfil.
+
 ---
 
-## 📚 Formação e estudos - Cursando
+## 📚 Formação e estudos — Em andamento
 
 - Análise e Desenvolvimento de Sistemas.
 - Administração de Sistemas Linux.
@@ -70,6 +77,6 @@ Evoluir profissionalmente em Infraestrutura de TI, Administração de Redes, Clo
 
 <div align="center">
 
-**Aprender • Praticar • Desenvolver • Evoluir**
+**Aprender • Praticar • Desenvolver • Evoluir** 🚀
 
 </div>
